@@ -18,6 +18,7 @@ h2 {
   border-bottom: 1px solid #2b3a5c;
 }
 .meta { color: #8a9bbd; font-size: 0.9em; margin: 0 0 1.5em; }
-ul { padding-left: 1.3em; }
+h3 { font-size: 1em; margin: 1.4em 0 0.4em; }
+ul, ol { padding-left: 1.3em; }
 li { margin: 0.3em 0; }
 a { color: #58a6ff; }
